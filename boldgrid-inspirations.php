@@ -2,7 +2,7 @@
 /**
  * Plugin Name: BoldGrid Inspirations
  * Plugin URI: https://www.boldgrid.com/boldgrid-inspirations/
- * Version: 2.9.4
+ * Version: 2.9.5
  * Author: BoldGrid <support@boldgrid.com>
  * Author URI: https://www.boldgrid.com/
  * Description: Find inspiration, customize, and launch! BoldGrid Inspirations includes FREE WordPress themes and is the easiest way to launch a new WordPress site complete with custom content.
@@ -27,6 +27,12 @@ if ( ! defined( 'BOLDGRID_BASE_URL' ) ) {
 
 // Prevent direct calls.
 require BOLDGRID_BASE_DIR . '/pages/templates/restrict-direct-access.php';
+
+
+if ( ! defined( 'BOLDGRID_INSPIRATIONS_EOL_NOTICE' ) ) {
+	define( 'BOLDGRID_INSPIRATIONS_EOL_NOTICE', true );
+	require_once dirname( __FILE__ ) . '/includes/class-boldgrid-inspirations-eol-notice.php';
+}
 
 // If our class is not loaded, then require it.
 if ( ! class_exists( 'Boldgrid_Inspirations' ) ) {

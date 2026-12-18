@@ -4,13 +4,15 @@ Tags: inspiration, customization, build, create, design
 Requires at least: 4.4
 Tested up to: 6.9
 Requires PHP: 5.4
-Stable tag: 2.9.4
+Stable tag: 2.9.5
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-BoldGrid Inspirations is an inspiration-driven plugin to assist with creating a fresh new website, or to customize an existing website.
+No longer receiving updates, security patches, or new development. Support for active customers remains through Friday, February 12, 2027.
 
 == Description ==
+BoldGrid Inspirations will no longer receive updates, security patches, or new development. New designs from our servers are no longer available. Sites you already built may continue to function, but compatibility with newer versions of WordPress may degrade over time. Support for active customers remains available through Friday, February 12, 2027. On that date, this product and related services will be shut down, and product support will end.
+
 
 BoldGrid Inspirations is an inspiration-driven plugin to assist with creating a fresh new website, or to customize an existing website.
 
@@ -34,6 +36,9 @@ The second phase is Customization; tools to transform your website into your vis
 3. You will find the Inspirations menu in your WordPress Dashboard / admin panel.
 
 == Changelog ==
+
+= 2.9.5 =
+* Notice: Added a dismissible admin notice that development and support for this product are ending.
 
 = 2.9.4 =
 
@@ -924,8 +929,13 @@ Release date: Nov 20th, 2018
 * Initial public release.
 
 == Upgrade Notice ==
+
+= 2.9.5 =
+This is the final release. This plugin will no longer receive updates, security patches, or new development. Compatibility with newer versions of WordPress may degrade. Support for active customers remains available through Friday, February 12, 2027. On that date, product support will end.
+
 = 1.3 =
 Version 1.3 has been released with a redesigned Inspiration phase. For more information on this change and others, please visit our blog at https://www.boldgrid.com/boldgrid-1-3-released/ .
 
 = 1.0.2 =
 Users should upgrade to version 1.0.2 to ensure proper BoldGrid theme updates.
+
