@@ -10,3 +10,5 @@ vendor
 assets/css/font-awesome/
 assets/css/jquery-toggles/
 assets/js/jquery-toggles/
+build/
+.phpunit.result.cache
