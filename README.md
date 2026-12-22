@@ -47,3 +47,9 @@ Install the WordPress test suite once, then run PHPUnit:
 bash bin/install-wp-tests.sh wordpress_test root '' localhost latest
 vendor/bin/phpunit
 ```
+
+### Releases ###
+
+`bin/build-release.sh` builds `build/boldgrid-inspirations.zip` from the current commit. Build with Composer 2.2 LTS; later versions generate an autoloader that does not support PHP 5.4.
+
+Pushing a version tag, such as `2.9.5`, runs CI and publishes a GitHub Release with that ZIP. The tag must match the version in `boldgrid-inspirations.php`, `package.json` and `readme.txt`, and the changelog in `readme.txt` must have an entry for it.
