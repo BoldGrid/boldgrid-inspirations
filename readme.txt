@@ -39,6 +39,7 @@ The second phase is Customization; tools to transform your website into your vis
 
 = 2.9.5 =
 * Notice: Added a dismissible admin notice that development and support for this product are ending.
+* Bug Fix: Fixed a database error on MySQL 8 when checking whether an image is used in a shortcode [#123](https://github.com/BoldGrid/boldgrid-inspirations/issues/123)
 * Update: Added the end-of-life notice to the plugin readme and upgrade notice.
 * Update: Updated the BoldGrid Library to 2.13.15.
 * Update: Tested up to WordPress 6.9.
