@@ -10,10 +10,6 @@
 
 defined( 'ABSPATH' ) || exit;
 
-if ( class_exists( 'Boldgrid_Inspirations_Eol_Notice' ) ) {
-	return;
-}
-
 /**
  * Final notice that development and support for this product are ending.
  */
@@ -57,6 +53,20 @@ class Boldgrid_Inspirations_Eol_Notice {
 	}
 
 	/**
+	 * Get the notice text.
+	 *
+	 * The readme.txt description and upgrade notice, and README.md, carry this same text. Update them
+	 * together.
+	 *
+	 * @since 2.9.5
+	 *
+	 * @return string
+	 */
+	public static function get_message() {
+		return __( 'Thank you for using BoldGrid Inspirations. We are glad we could help you get WordPress sites online over the last few years. We are discontinuing this product. It will no longer receive updates, security patches, or new development. New site designs and catalog content from our servers are no longer available. Sites you already built may continue to function, but compatibility with newer versions of WordPress may degrade over time. Support for active customers remains available through Friday, February 12, 2027. After that date, this product and related services will be shut down, and product support will end. Please plan to manage those sites without Inspirations going forward.', 'boldgrid-inspirations' );
+	}
+
+	/**
 	 * Print the notice.
 	 */
 	public static function render() {
@@ -69,11 +79,10 @@ class Boldgrid_Inspirations_Eol_Notice {
 			return;
 		}
 
-		$message = 'Thank you for using BoldGrid Inspirations. We are glad we could help you get WordPress sites online over the last few years. We are discontinuing this product. It will no longer receive updates, security patches, or new development. New site designs and catalog content from our servers are no longer available. Sites you already built may continue to function, but compatibility with newer versions of WordPress may degrade over time. Support for active customers remains available through Friday, February 12, 2027. After that date, this product and related services will be shut down, and product support will end. Please plan to manage those sites without Inspirations going forward.';
-		$nonce   = wp_create_nonce( self::AJAX_ACTION );
+		$nonce = wp_create_nonce( self::AJAX_ACTION );
 
 		echo '<div class="notice notice-warning is-dismissible" id="' . esc_attr( self::NOTICE_ID ) . '"><p>';
-		echo esc_html( $message );
+		echo esc_html( self::get_message() );
 		echo '</p></div>';
 
 		$settings = array(
