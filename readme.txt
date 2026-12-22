@@ -8,11 +8,11 @@ Stable tag: 2.9.5
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-No longer receiving updates, security patches, or new development. Support for active customers remains available through Friday, February 12, 2027.
+No longer receiving updates, security patches, or new development. Support for active customers remains through Friday, February 12, 2027.
 
 == Description ==
 
-Thank you for using BoldGrid Inspirations. We are glad we could help you get WordPress sites online over the last few years. We are discontinuing this product. It will no longer receive updates, security patches, or new development. New site designs and catalog content from our servers are no longer available. Sites you already built may continue to function, but compatibility with newer versions of WordPress may degrade over time. Support for active customers remains available through Friday, February 12, 2027. After that date, this product and related services will be shut down, and product support will end. Please plan to manage those sites without Inspirations going forward.
+BoldGrid Inspirations will no longer receive updates, security patches, or new development. New designs from our servers are no longer available. Sites you already built may continue to function, but compatibility with newer versions of WordPress may degrade over time. Support for active customers remains available through Friday, February 12, 2027. On that date, this product and related services will be shut down, and product support will end.
 
 BoldGrid Inspirations is an inspiration-driven plugin to assist with creating a fresh new website, or to customize an existing website.
 
@@ -934,7 +934,7 @@ Release date: Nov 20th, 2018
 == Upgrade Notice ==
 
 = 2.9.5 =
-Thank you for using BoldGrid Inspirations. We are glad we could help you get WordPress sites online over the last few years. We are discontinuing this product. It will no longer receive updates, security patches, or new development. New site designs and catalog content from our servers are no longer available. Sites you already built may continue to function, but compatibility with newer versions of WordPress may degrade over time. Support for active customers remains available through Friday, February 12, 2027. After that date, this product and related services will be shut down, and product support will end. Please plan to manage those sites without Inspirations going forward.
+BoldGrid Inspirations will no longer receive updates, security patches, or new development. New designs from our servers are no longer available. Sites you already built may continue to function, but compatibility with newer versions of WordPress may degrade over time. Support for active customers remains available through Friday, February 12, 2027. On that date, this product and related services will be shut down, and product support will end.
 
 = 1.3 =
 Version 1.3 has been released with a redesigned Inspiration phase. For more information on this change and others, please visit our blog at https://www.boldgrid.com/boldgrid-1-3-released/ .

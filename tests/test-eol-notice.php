@@ -48,14 +48,27 @@ class Test_Boldgrid_Inspirations_Eol_Notice extends WP_UnitTestCase {
 	}
 
 	/**
-	 * The readme files must carry the same text as the notice.
+	 * The short text must be the same in each readme location, and agree with the notice.
 	 */
-	public function test_readme_text_matches_notice() {
-		$message = Boldgrid_Inspirations_Eol_Notice::get_message();
+	public function test_readme_text_agrees_with_notice() {
+		$readme = file_get_contents( BOLDGRID_BASE_DIR . '/readme.txt' );
+		$short  = strtok( trim( $this->get_readme_section( 'Description' ) ), "\n" );
 
-		$this->assertStringContainsString( $message, $this->get_readme_section( 'Description' ) );
-		$this->assertStringContainsString( "= 2.9.5 =\n" . $message . "\n", $this->get_readme_section( 'Upgrade Notice' ) );
-		$this->assertStringContainsString( $message, file_get_contents( BOLDGRID_BASE_DIR . '/README.md' ) );
+		$this->assertStringContainsString( "= 2.9.5 =\n" . $short . "\n", $this->get_readme_section( 'Upgrade Notice' ) );
+		$this->assertStringContainsString( '> **End of life:** ' . $short . "\n", file_get_contents( BOLDGRID_BASE_DIR . '/README.md' ) );
+
+		// The short description is the line before the first section.
+		$summary = trim( strrchr( trim( strstr( $readme, '== Description ==', true ) ), "\n" ) );
+		$facts   = array( 'updates, security patches, or new development', 'Support for active customers remains' );
+
+		foreach ( array( Boldgrid_Inspirations_Eol_Notice::get_message(), $short, $summary ) as $text ) {
+			preg_match_all( '/\w+day, \w+ \d{1,2}, \d{4}/', $text, $dates );
+			$this->assertSame( array( 'Friday, February 12, 2027' ), $dates[0], $text );
+
+			foreach ( $facts as $fact ) {
+				$this->assertStringContainsString( $fact, $text );
+			}
+		}
 	}
 
 	/**

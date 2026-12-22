@@ -55,8 +55,8 @@ class Boldgrid_Inspirations_Eol_Notice {
 	/**
 	 * Get the notice text.
 	 *
-	 * The readme.txt description and upgrade notice, and README.md, carry this same text. Update them
-	 * together.
+	 * The readme.txt description and upgrade notice, and README.md, carry a shorter version. Keep the
+	 * dates in all of them the same.
 	 *
 	 * @since 2.9.5
 	 *
