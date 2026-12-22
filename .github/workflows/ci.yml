@@ -13,16 +13,24 @@ permissions:
 
 jobs:
   phpunit:
-    name: PHPUnit (PHP ${{ matrix.php }})
+    name: PHPUnit (PHP ${{ matrix.php }}, ${{ matrix.db }})
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     strategy:
       fail-fast: false
       matrix:
         php: ['7.4', '8.0', '8.3', '8.5']
+        db: ['mysql:8.0']
+        include:
+          - php: '7.4'
+            db: mysql:5.7
+          - php: '8.3'
+            db: mysql:8.4
+          - php: '8.3'
+            db: mariadb:10.11
     services:
       mysql:
-        image: mysql:8.0
+        image: ${{ matrix.db }}
         env:
           MYSQL_ROOT_PASSWORD: root
         ports:
